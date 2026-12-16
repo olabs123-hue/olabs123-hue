@@ -1,6 +1,6 @@
 # Hi, I'm Olamide 👋
 
-### Full-Stack & Distributed Systems Engineer
+### Software Engineer | C++ & Distributed Systems
 
 I'm a Computer Engineering undergraduate at the University of Lagos, building web applications, reliable APIs, database-backed services, and distributed systems.
 
@@ -10,11 +10,11 @@ I enjoy working across the stack—from browser interfaces and API design to tra
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | React, JavaScript, HTML, CSS |
 | Backend & systems | Python, FastAPI, C++17, REST APIs |
 | Data | PostgreSQL, SQLite |
 | Infrastructure | Docker, Apache Kafka, AWS, GitHub Actions |
 | Practices | Automated testing, CI/CD, concurrency, authentication, fault tolerance |
+| Frontend | React, TypeScript, JavaScript |
 
 ## 🎯 Featured systems portfolio — Bloomberg SWE internship
 
