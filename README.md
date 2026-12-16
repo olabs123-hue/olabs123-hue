@@ -31,6 +31,18 @@ The three projects on my Bloomberg-focused CV lead this selection. The additiona
 
 > These are educational engineering projects. Follow each repository's evidence and scope notes; matching-only or in-memory measurements are not production throughput.
 
+## 📊 Verified engineering results (independent projects)
+
+**These are verifiable engineering metrics, but my public GitHub does not independently establish production impact at either employer.** The following results come from *independent portfolio implementations* and their GitHub Actions runs—not from Sharp Technologies' or Chrisdeb's production systems.
+
+| Independent project | Measured or tested result | Verifiable evidence |
+| --- | --- | --- |
+| **[ClaimForge — PostgreSQL job scheduler](https://github.com/olabs123-hue/ClaimForge-Scheduler)** | **100/100 unique job acknowledgements**, **12 worker threads**, **0 duplicate claims** in a disposable PostgreSQL 16 CI test; **13 unit/API tests + 2 PostgreSQL integration tests** passed; **87.02% core/API test coverage** | [Successful CI run](https://github.com/olabs123-hue/ClaimForge-Scheduler/actions/runs/45397446865) · [Recorded metrics](https://github.com/olabs123-hue/ClaimForge-Scheduler/blob/main/VERIFIED_CI_METRICS.json) |
+| **[SprintBoard — task dashboard rebuild](https://github.com/olabs123-hue/SprintBoard)** | **15 backend tests** and **4 Playwright browser tests** passed, covering authentication, task workflows, filtering and KPI updates; production build and lint checks passed | [Successful CI run](https://github.com/olabs123-hue/SprintBoard/actions/runs/45405389149) |
+| **[LedgerFlow — fictional-money ledger](https://github.com/olabs123-hue/LedgerFlow.)** | In one runner-local **100-transfer** test with **4 workers**, measured **82.29 simulated transfers/s** and **68.17 ms p95**; **0 reconciliation errors**, **200 balanced journal entries**. This used an in-process FastAPI TestClient with PostgreSQL—not external network load or a sustained production workload. | [Successful CI run](https://github.com/olabs123-hue/LedgerFlow./actions/runs/45073286344) · [Benchmark scope/report](https://github.com/olabs123-hue/LedgerFlow./blob/main/PHASE3_REPORT.md) |
+
+**Attribution and scope:** ClaimForge and SprintBoard are independent reimplementations related to technologies I have worked with. Their CI results **do not verify Sharp Technologies' or Chrisdeb's production user counts, endpoint counts, release history, performance, or my PR-review totals at those companies**. Employer-specific impact would require appropriately shareable records from those organizations. All throughput and reliability figures above refer only to the stated synthetic CI conditions.
+
 ## 🚀 Featured work
 
 ### [LedgerFlow — Full-Stack Financial Ledger](https://github.com/olabs123-hue/LedgerFlow.)
