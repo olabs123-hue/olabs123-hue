@@ -33,6 +33,9 @@ The three projects on my Bloomberg-focused CV lead this selection. The additiona
 
 ## 📊 Verified engineering results (independent projects)
 
+**[Recruiter verification guide — CI runs, measurable outcomes, code and attribution boundaries](RECRUITER_ENGINEERING_EVIDENCE.md)**
+
+
 **These are verifiable engineering metrics, but my public GitHub does not independently establish production impact at either employer.** The following results come from *independent portfolio implementations* and their GitHub Actions runs—not from Sharp Technologies' or Chrisdeb's production systems.
 
 | Independent project | Measured or tested result | Verifiable evidence |
