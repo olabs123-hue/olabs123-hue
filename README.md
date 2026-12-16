@@ -16,6 +16,21 @@ I enjoy working across the stack—from browser interfaces and API design to tra
 | Infrastructure | Docker, Apache Kafka, AWS, GitHub Actions |
 | Practices | Automated testing, CI/CD, concurrency, authentication, fault tolerance |
 
+## 🎯 Featured systems portfolio — Bloomberg SWE internship
+
+The three projects on my Bloomberg-focused CV lead this selection. The additional three showcase real-time delivery, networking, and financial-data query engineering.
+
+| Project | Engineering focus |
+| --- | --- |
+| **[TradeLoop](https://github.com/olabs123-hue/TradeLoop)** | Simulated trading, C++ matching, Kafka/PostgreSQL settlement reconciliation and fault recovery; synthetic benchmarks only |
+| **[Limit Order Book Simulator](https://github.com/olabs123-hue/Limit-Order-Book-Simulator)** | Standalone C++17 price-time matching, FIFO order lifecycle, checksummed committed-batch journal and replay |
+| **[AtlasKV](https://github.com/olabs123-hue/AtlasKV-Transactional-Database)** | C++17 MVCC, optimistic transactions, secondary indexing and experimental WAL recovery |
+| **[MarketStream](https://github.com/olabs123-hue/MarketStream)** | Simulated market-data terminal, stateful C++ book, sequence checks and bounded WebSocket fanout |
+| **[Proxy](https://github.com/olabs123-hue/Proxy)** | C++17 epoll-based reverse proxy, balancing, health checks, caching and fault recovery |
+| **[Chronos](https://github.com/olabs123-hue/Chronos)** | Historical as-of queries, revisions, point-in-time correctness and indexed financial-data access |
+
+> These are educational engineering projects. Follow each repository's evidence and scope notes; matching-only or in-memory measurements are not production throughput.
+
 ## 🚀 Featured work
 
 ### [LedgerFlow — Full-Stack Financial Ledger](https://github.com/olabs123-hue/LedgerFlow.)
