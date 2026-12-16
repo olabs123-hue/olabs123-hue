@@ -31,6 +31,10 @@ The three projects on my Bloomberg-focused CV lead this selection. The additiona
 
 > These are educational engineering projects. Follow each repository's evidence and scope notes; matching-only or in-memory measurements are not production throughput.
 
+## 💼 Professional experience
+
+[View my professional experience and the limits of its public verification](PROFESSIONAL_EXPERIENCE_OVERVIEW.md) — Sharp Technologies and Chrisdeb responsibilities, with separately labeled independent engineering tests.
+
 ## 📊 Verified engineering results (independent projects)
 
 **[Recruiter verification guide — CI runs, measurable outcomes, code and attribution boundaries](RECRUITER_ENGINEERING_EVIDENCE.md)**
